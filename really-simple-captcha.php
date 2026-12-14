@@ -205,8 +205,6 @@ class ReallySimpleCaptcha {
 					imagepng( $im, $file );
 			}
 
-			imagedestroy( $im );
-
 			$this->chmod( $file, $this->file_mode );
 		}
 
