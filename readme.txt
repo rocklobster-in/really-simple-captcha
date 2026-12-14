@@ -7,7 +7,7 @@ Donate link: https://contactform7.com/donate/
 Stable tag: 2.4
 Requires at least: 7.1
 Requires PHP: 8.3
-Tested up to: 7.1
+Tested up to: 7.2
 
 Really Simple CAPTCHA is a CAPTCHA module intended to be called from other plugins. It is originally created for my Contact Form 7 plugin.
 
